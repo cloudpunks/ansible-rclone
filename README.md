@@ -43,7 +43,7 @@ Architecture of the package to install
 #### Default value
 
 ```YAML
-rclone_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+rclone_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'arm', 'armv6l': 'arm-v6', 'armv7l': 'arm-v7', 'mips': 'mips', 'mipsel': 'mipsle'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### rclone_backups_extra
