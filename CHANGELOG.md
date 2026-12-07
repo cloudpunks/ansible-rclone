@@ -1,5 +1,27 @@
 # Changelog
 
+## [2.19.0](https://github.com/rolehippie/rclone/compare/v2.18.0...v2.19.0) (2026-12-07)
+
+* automated release update [skip ci] ([64f1d57](https://github.com/rolehippie/rclone/commit/64f1d5735e20a3acdb3dec4993c1e8f3922ba716))
+* automated release update [skip ci] ([f2b70ea](https://github.com/rolehippie/rclone/commit/f2b70ea64a111152591539caede5ad163c93259c))
+* automated release update [skip ci] ([a14dde0](https://github.com/rolehippie/rclone/commit/a14dde07525c5f902da1a97cf85e77d2f5690807))
+
+### Features
+
+* extend arch detection list to all available values ([2f3f1fd](https://github.com/rolehippie/rclone/commit/2f3f1fda291605dc3945d722087912a8187a5e77))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#147](https://github.com/rolehippie/rclone/issues/147)) ([7265b0f](https://github.com/rolehippie/rclone/commit/7265b0f7f5df255e34269c377b285e133ab10b5b))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#143](https://github.com/rolehippie/rclone/issues/143)) ([d4101d7](https://github.com/rolehippie/rclone/commit/d4101d70566fa4b869a03b40ab57731974191cad))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#144](https://github.com/rolehippie/rclone/issues/144)) ([db025bf](https://github.com/rolehippie/rclone/commit/db025bf59f891d45ace8e4b9939010a2c29ade75))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#145](https://github.com/rolehippie/rclone/issues/145)) ([65d78f3](https://github.com/rolehippie/rclone/commit/65d78f3b0225a2b70b747df259cf26756ae62bbb))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#149](https://github.com/rolehippie/rclone/issues/149)) ([71369d0](https://github.com/rolehippie/rclone/commit/71369d02e24e97c6cd662f8d27704ee410f76cb0))
+* **mise:** update dependency prek to v0.5.11 ([#142](https://github.com/rolehippie/rclone/issues/142)) ([7867a2a](https://github.com/rolehippie/rclone/commit/7867a2a3ac1096f1be0079a9f29ec78247bca6e9))
+* **mise:** update dependency prek to v0.5.12 ([#146](https://github.com/rolehippie/rclone/issues/146)) ([c113aca](https://github.com/rolehippie/rclone/commit/c113acae08301326067677410bac6dc106ae6a15))
+* **mise:** update dependency prek to v0.6.0 ([#148](https://github.com/rolehippie/rclone/issues/148)) ([4f68bbd](https://github.com/rolehippie/rclone/commit/4f68bbdd8ab7d92d12b89b44ebc90f110da67306))
+* **mise:** update dependency prek to v0.6.1 ([#150](https://github.com/rolehippie/rclone/issues/150)) ([683847d](https://github.com/rolehippie/rclone/commit/683847d25073041f249cc3bae041954f5a0e67e2))
+
 ## [2.18.0](https://github.com/rolehippie/rclone/compare/v2.17.1...v2.18.0) (2026-11-09)
 
 ### Dependencies
